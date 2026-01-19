@@ -1,0 +1,8 @@
+{
+  "schema": "bc",
+  "table": "BI_GLE",
+  "watermark_column": "Posting_Date",
+  "default_watermark": "2023-01-01T00:00:00Z",
+  "watermark_type": "datetime",
+  "watermark_value": "2025-01-01T00:00:00Z"
+}

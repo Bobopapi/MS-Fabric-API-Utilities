@@ -1,0 +1,56 @@
+{
+    "fabric_artifacts": {
+        "abfss_lakehouse_tables_template": "abfss://{workspace_name}@onelake.dfs.fabric.microsoft.com/{lakehouse_name}.Lakehouse/Tables/{target_schema}/{artifact_path}",
+        "feature_jco": {
+            "workspace_id": "***",
+            "workspace_name": "<workspace_name>",
+            "orchestration_data_store_id": "***",
+            "orchestration_data_store_name": "Orchestration_Store",
+            "bronze_lakehouse_id": "***",
+            "bronze_lakehouse_name": "Bronze_Lakehouse"
+        },
+        "dev": {
+            "workspace_id": "***",
+            "workspace_name": "<workspace_name>",
+            "orchestration_data_store_id": "***",
+            "orchestration_data_store_name": "***",
+            "bronze_lakehouse_id": "***",
+            "bronze_lakehouse_name": "Bronze_Lakehouse"
+        },
+        "uat": {
+            "workspace_id": "***",
+            "workspace_name": "<workspace_name>",
+            "orchestration_data_store_id": "***",
+            "orchestration_data_store_name": "***",
+            "bronze_lakehouse_id": "***",
+            "bronze_lakehouse_name": "Bronze_Lakehouse"
+        },
+        "prd": {
+            "workspace_id": "***",
+            "workspace_name": "<workspace_name>",
+            "orchestration_data_store_id": "***",
+            "orchestration_data_store_name": "***",
+            "bronze_lakehouse_id": "***",
+            "bronze_lakehouse_name": "Bronze_Lakehouse"
+        }
+    },
+    "etl_config": {
+        "bronze": {
+            "default_partition_columns": [],
+            "default_batch_size": 20000,
+            "default_column_mapping": {},
+            "metadata_columns": [
+                "batch_id",
+                "pipeline_run_id",
+                "batch_timestamp",
+                "batch_source_key",
+                "effective_from_time"
+            ],
+            "user_email": "***",
+            "ptkb_zip_secret": "***",
+            "graphapi_client_id": "***",
+            "graphapi_client_secret": "***",
+            "graphapi_tenant_id": "***"
+        }
+    }
+}

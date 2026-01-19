@@ -1,0 +1,26 @@
+{
+    "business_central": {
+        "auth_type": "oauth2",
+        "client_id": "***",
+        "client_secret": "***",
+        "resource_url": "https%3A%2F%2Fapi.businesscentral.dynamics.com%2F.default",
+        "token_url": "https://login.microsoftonline.com/{tenant_id}/oauth2/v2.0/token",
+        "tenant_id": "***",
+        "scope": "https://api.businesscentral.dynamics.com/.default",
+        "bc_endpoint_prefix": "https://api.businesscentral.dynamics.com/v2.0/***/Production/ODatav4/",
+        "default_company_list": [
+            "***"
+        ],
+        "batch_size": 2000000,
+        "default_api_page_size": 20000,
+        "default_extraction_worker_count": 1,
+        "api_retries": 3,
+        "backoff_seconds": 8,
+        "default_incremental_range": "2m",
+        "default_partition_columns": []
+    },
+    "mas": {
+        "auth_type": "apikey",
+        "keyid": "***"
+    }
+}

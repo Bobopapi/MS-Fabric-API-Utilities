@@ -1,0 +1,22 @@
+{
+  "source": "Business Central",
+  "api_name": "Posted_Approval_Entries",
+  "endpoint_url": "https://api.businesscentral.dynamics.com/v2.0/{tenant_id}/Production/ODatav4/Company('{company_id}')/Posted_Approval_Entries",
+  "target_schema": "bc",
+  "target_table": "post_appr_entries",
+  "load_mode": "delta",
+  "extraction_worker_count": 2,
+  "column_mapping": {
+    "Entry_No": "abc_entry_no",
+    "PostedRecordID": "abc_postedrecid",
+    "Iteration_No": "abc_iteration_no",
+    "Company": "abc_company"
+  },
+  "batch_source_key": [
+    "Entry_No"
+  ],
+  "delta_config": {
+    "type": "datetime",
+    "column": "Last_Date_Time_Modified"
+  }
+}
